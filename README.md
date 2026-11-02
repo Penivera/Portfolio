@@ -5,7 +5,7 @@
 
 I build resilient, high-availability systems that solve high-stakes operational and technical challenges: low-level system runtimes, developer build pipelines, enterprise datacenter virtualization, high-throughput trading platforms, and distributed Web3 systems. Simply put, I engineer infrastructure and software that performs reliably under pressure.
 
-- **Systems, Compilers & Performance:** High-performance services in Rust and Python. Contributor to CCXT (34k+ stars), decoupling core engine runtimes, accelerating developer build velocity, and eliminating CI runner OOM crashes.
+- **Systems, Compilers & Performance:** High-performance services in Rust and Python. Core contributor to CCXT (44k+ stars, merged PR #30723, selected for XERJ Corpus Hub), decoupling core engine runtimes, accelerating developer build velocity, and eliminating CI runner OOM crashes.
 - **Application Infrastructure & Virtualization:** Administered the Akwa Ibom State (AKS) application infrastructure segment at Equinix Colocation Datacenter under the Joint Revenue Board (JRB) Programme on hardware and networks provisioned by the datacenter team: maintaining 99.9% uptime for the state tax portal, migrating core application servers to hardened Linux in an isolated DMZ, configuring multi-homed dual-IP routing against DDoS attacks, and running automated Coolify deployments and Veeam backup verification.
 - **Security First:** Zero-trust architecture, capability-based sandboxing, and perimeter defense (NEAR AI IronClaw WASM plugins); boundaries are designed in from day zero, not patched in later.
 - **Distributed Systems & Blockchain:** Built on Solana, NEAR, and TON: private payment infrastructure (Veil), staking programs, real estate smart contracts, and published crates on crates.io.
@@ -44,8 +44,13 @@ I build resilient, high-availability systems that solve high-stakes operational 
 ## Featured Work & Open Source
 
 ### CCXT - Rust Engine Decoupling & Transpiler Concurrency Architecture
-Architectural overhaul of CCXT's Rust engine and TypeScript transpile pipeline across ~200 crypto exchanges (34k+ stars). Decoupled the hand-written engine runtime into `rust/ccxt-core` with zero breaking changes, capped transpile worker fan-out to prevent runner OOM terminations, and added automated `mold`/`lld` high-performance linker detection.
-→ **GitHub PR:** [#30723](https://github.com/ccxt/ccxt/pull/30723)
+Architectural overhaul of CCXT's Rust engine and TypeScript transpile pipeline across ~200 crypto exchanges (44k+ stars). Decoupled the hand-written engine runtime into `rust/ccxt-core` with zero breaking changes, capped transpile worker fan-out to prevent runner OOM terminations, and added automated `mold`/`lld` high-performance linker detection.
+
+Selected for the **[XERJ Corpus Hub](https://hub.xerj.org/contributors/Penivera)** (`ccxt--ccxt` reference corpus), where this implementation serves as the verified reference memory and worked example for AI coding agents worldwide.
+
+[![XERJ Corpus Hub contributor](https://hub.xerj.org/contributors/Penivera/badge.svg)](https://hub.xerj.org/contributors/Penivera)
+
+→ **GitHub PR:** [#30723](https://github.com/ccxt/ccxt/pull/30723) · **XERJ Corpus Hub:** [hub.xerj.org/contributors/Penivera](https://hub.xerj.org/contributors/Penivera)
 
 ---
 
@@ -97,6 +102,7 @@ Async-first Rust library for the Telegram Bot API published on crates.io, with T
 
 ## Leadership & Achievements
 
+- **XERJ Corpus Hub Contributor:** Work on CCXT engine decoupling and compiler optimization indexed as verified reference memory for AI coding agents ([hub.xerj.org/contributors/Penivera](https://hub.xerj.org/contributors/Penivera))
 - **Systems, Backend & Automation Engineer:** Faschcom (Azure Linux VPS, GlitchTip & Sentry telemetry, automation pipelines)
 - **Dev Lead:** CAFX (high-frequency trading platform)
 - **Campus Lead:** SuperteamNG, University of Uyo
