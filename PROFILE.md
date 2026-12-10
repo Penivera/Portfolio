@@ -1,14 +1,14 @@
 <h1 align="center">Hi, I'm Peniel Ben</h1>
-<h3 align="center">Systems, Backend &amp; Blockchain Engineer</h3>
+<h3 align="center">Systems, Backend, Fintech &amp; Blockchain Engineer</h3>
 
 ## About Me
 
-I build resilient, high-availability systems that solve high-stakes operational and technical challenges: low-level system runtimes, developer build pipelines, enterprise datacenter virtualization, high-throughput trading platforms, and distributed Web3 systems. Simply put, I engineer infrastructure and software that performs reliably under pressure.
+I build resilient, high-availability systems that solve high-stakes operational and technical challenges: fiat-first fintech &amp; payment rails, low-level system runtimes, developer build pipelines, enterprise datacenter virtualization, high-throughput trading platforms, and distributed Web3 systems. Simply put, I engineer infrastructure and software that performs reliably under pressure.
 
-- **Systems Development, Compilers & Performance:** High-performance systems and services in Rust and Python. Core contributor to CCXT (44k+ stars, merged PR #30723, selected for XERJ Corpus Hub), decoupling core engine runtimes, accelerating developer build velocity, and eliminating CI runner OOM crashes. Building fault-tolerant distributed systems like Bridge (multi-VM gossip network).
+- **Fintech & Payment Infrastructure:** Winner of the **Cleva × Tether Hackathon (UNIUYO, Nov 2026)** with **[Veil](https://yourveil.xyz)** — WhatsApp invoicing, private payroll, and Veil Sites settled in fiat (NGN) or stablecoins on Solana so users never need to know it's on-chain. Built cross-chain settlement (**Universal Name `.uni`**) and dual-rail marketplace escrow (**Reach**).
+- **Systems Development, Compilers & Performance:** High-performance systems and services in Rust and Python. Core contributor to CCXT (44k+ stars, merged PR #30723, selected for XERJ Corpus Hub), decoupling core engine runtimes, accelerating developer build velocity, and eliminating CI runner OOM crashes. Building distributed systems like **Bridge** (WireGuard + SWIM multi-VM ingress mesh) and **Sherd** (GPUI desktop + edge mesh).
 - **Application Infrastructure & Virtualization:** Administered the Akwa Ibom State (AKS) application infrastructure segment at Equinix Colocation Datacenter under the Joint Revenue Board (JRB) Programme on hardware and networks provisioned by the datacenter team: maintaining 99.9% uptime for the state tax portal, migrating core application servers to hardened Linux in an isolated DMZ, configuring multi-homed dual-IP routing against DDoS attacks, and running automated Coolify deployments and Veeam backup verification.
-- **Security First:** Zero-trust architecture, capability-based sandboxing, and perimeter defense (NEAR AI IronClaw WASM plugins); boundaries are designed in from day zero, not patched in later.
-- **Distributed Systems & Blockchain:** Built on Solana, NEAR, and TON: private payment infrastructure (Veil), staking programs, real estate smart contracts, and published crates on crates.io.
+- **Security First & Distributed Ledgers:** Zero-trust architecture, capability-based sandboxing (NEAR AI IronClaw WASM plugins), and zero-copy smart contracts across Solana (Pinocchio `no_std` & Anchor), NEAR Protocol, Stellar Soroban, and TON.
 
 ## Tech Stack
 
@@ -54,6 +54,12 @@ Selected for the **[XERJ Corpus Hub](https://hub.xerj.org/contributors/Penivera)
 
 ---
 
+### Veil *(Cleva × Tether Hackathon Winner — Nov 2026)*
+Fiat-first payments, private payroll, and **Veil Sites** — settled in Nigerian Naira (FossaPay/Paj Cash) or stablecoins on Solana. Features WhatsApp conversational invoicing with Gemini structured-output intent parsing, wallet-free WhatsApp/email sign-in, Umbra ZK shielded payroll vaults, scheduled payouts, and a visual Site Studio powering live organization collections (including UNIUYO CSC production provisioning) with teller review, receipts, RBAC, and Excel reports. *You don't need to know it's on-chain. That's the point.*
+→ **Live App:** [yourveil.xyz](https://yourveil.xyz) · **Announcement:** [LinkedIn](https://lnkd.in/p/ejTG4AvC) · **GitHub:** [Treasure-cd/veil-app](https://github.com/Treasure-cd/veil-app)
+
+---
+
 ### AKIRS & JRB Production Application Segment & Linux Cluster Migration
 Engineered and administered the Akwa Ibom State (AKS) application infrastructure segment deployed at Equinix Colocation Datacenter under the Joint Revenue Board (JRB) Programme, configuring virtual machines and networks on the ESXi cluster provisioned by the datacenter engineering team. Maintained 99.9% operational uptime for the public tax portal (akirs.ak.gov.ng), orchestrated the zero-downtime migration of 4 application servers to hardened Linux within the allocated DMZ, configured dual-IP multi-homing to neutralize DDoS risks, routed edge traffic to Traefik, and managed automated deployments via self-hosted Coolify.
 → **Live Portal:** [akirs.ak.gov.ng](https://akirs.ak.gov.ng/)
@@ -66,9 +72,33 @@ High-frequency trading platform. Core order-processing pipeline in Rust, strateg
 
 ---
 
-### Bridge - Fault-Tolerant Multi-VM Gossip Network
-Fault-tolerant distributed gossip network built in Rust for reliable communication across isolated virtual machine environments. Implements decentralized peer discovery, heartbeat-based liveness monitoring, and deterministic message propagation without centralized orchestration.
-→ **GitHub:** [Penivera/Bridge](https://github.com/Penivera/Bridge)
+### Bridge - Self-Aware Multi-VM Ingress & WireGuard Gossip Mesh
+Lightweight Rust daemon (built during my SIWES industrial training at the State Revenue Service) that unites a fleet of VMs into one coordinated ingress mesh. Establishes an encrypted WireGuard L3 overlay (`wg0`), detects failures via sub-second SWIM epidemic gossip, runs Bully leader election, routes TLS SNI traffic with zero-copy kernel `splice(2)` and SHA-256 consistent hashing, and auto-discovers Coolify Docker services.
+→ **Docs & Site:** [bridgemesh.space](https://bridgemesh.space) · **GitHub:** [Penivera/Bridge](https://github.com/Penivera/Bridge)
+
+---
+
+### Sherd - Decentralized Edge Compute & Local Device Mesh
+Pure-Rust edge compute and device-to-device networking stack featuring a GPU-accelerated native desktop client (Zed GPUI), pure-Rust Argon2/Ed25519 Solana auth & OS keychain, Wi-Fi hotspot discovery daemon/CLI over Unix IPC (`sherd-ipc.sock`), binary wire protocol, UDP gossip mesh, and distributed task mempool.
+→ **GitHub:** [Penivera/sherd](https://github.com/Penivera/sherd)
+
+---
+
+### Universal Name (`.uni`) - Chain-Agnostic Domain & Multichain Settlement Layer
+One name, any chain, any currency, optional bank payout. Built on NEAR Protocol (`near-sdk v5` Rust registry contract) with a FastAPI cross-chain intent router (NEAR Intents 1Click API & Chain Signatures), Vue 3 universal pay portal, TypeScript/Python/Rust SDKs, a MetaMask Snap, and native `.uni` resolution in a MyNearWallet fork across 20+ blockchains.
+→ **Live Demo:** [unamereg.xyz](https://unamereg.xyz/) · **GitHub:** [Penivera/Uname](https://github.com/Penivera/Uname)
+
+---
+
+### Reach - Zero-Copy Solana Escrow & Local Services Marketplace
+Local task and services marketplace settled by a zero-copy `no_std` Solana escrow program ported to **Pinocchio** (under 20KB, verified on devnet), backed by a FastAPI + PostGIS geospatial API, Next.js web app, and dual wallet + Naira (FossaPay/Obiex) funding rails.
+→ **GitHub:** [Penivera/Reach](https://github.com/Penivera/Reach)
+
+---
+
+### Additional Projects & Experiments
+- **Dual-HQ API:** Production-hardened Rust Axum 0.8 + SeaORM 2.0 + PostgreSQL hiring API — [Penivera/dual-hq](https://github.com/Penivera/dual-hq)
+- **Other Experiments:** [StockForge](https://github.com/Penivera/stocklanda) (tokenized equity options/ETFs on Solana devnet), [FossaPay Demos](https://github.com/Penivera/fossapay-demo) (NGN payment integration examples), [ChainCall](https://github.com/Penivera/ChainCall) (Anchor IDL simulator), [FluxaX V2](https://github.com/wiselyunchain/fluxa) (NGN ↔ crypto bridge), [PrivatePay](https://github.com/AHKAYY007/privacy-payroll-on-stellar) (Stellar Soroban confidential payroll)
 
 ---
 
@@ -90,12 +120,6 @@ Added GitHub and Discord WASM components with capability-based security to NEAR 
 
 ---
 
-### Veil
-Private payment infrastructure on Solana featuring NFC contactless tap-to-pay (turning phones into POS terminals), WhatsApp conversational invoicing, Umbra privacy payroll, and Pajramp fiat off-ramps.
-→ **GitHub:** [Penivera/veil](https://github.com/Penivera/veil)
-
----
-
 ### SeaORM Pro (SeaQL)
 Native Actix-web integration for the SeaORM admin panel: 3,277 additions, JWT auth, and a GraphQL playground.
 → **GitHub PR:** [#3](https://github.com/SeaQL/sea-orm-pro/pull/3)
@@ -108,6 +132,7 @@ Async-first Rust library for the Telegram Bot API published on crates.io, with T
 
 ## Leadership & Achievements
 
+- **Cleva × Tether Hackathon Winner (UNIUYO, Nov 2026):** Won 1st place with **[Veil](https://yourveil.xyz)** — WhatsApp invoicing, private payroll, and Veil Sites settled in fiat or crypto on Solana ([LinkedIn announcement](https://lnkd.in/p/ejTG4AvC))
 - **XERJ Corpus Hub Contributor:** Work on CCXT engine decoupling and compiler optimization indexed as verified reference memory for AI coding agents ([hub.xerj.org/contributors/Penivera](https://hub.xerj.org/contributors/Penivera))
 - **Systems, Backend & Automation Engineer:** Faschcom (Azure Linux VPS, GlitchTip & Sentry telemetry, automation pipelines)
 - **Dev Lead:** CAFX (high-frequency trading platform)

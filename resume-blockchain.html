@@ -1,0 +1,963 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="description" content="Resume of Peniel Ben - Blockchain, Fintech, Systems &amp; Backend Engineer.">
+<title>Peniel Ben - Resume | Blockchain, Fintech, Systems &amp; Backend Engineer</title>
+<link rel="icon" type="image/jpeg" href="favicon.jpg">
+
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Space+Grotesk:wght@500;600;700&display=swap" rel="stylesheet">
+
+<script>
+    (function() {
+        try {
+            var saved = localStorage.getItem('theme');
+            var prefersDark = window.matchMedia && window.matchMedia('(prefers-color-scheme: dark)').matches;
+            var theme = saved || (prefersDark ? 'dark' : 'light');
+            document.documentElement.setAttribute('data-theme', theme);
+        } catch (e) {}
+    })();
+</script>
+
+<style>
+:root, [data-theme="dark"] {
+    --bg-page: #070709;
+    --bg-card: #0e0e12;
+    --border-color: rgba(255, 255, 255, 0.1);
+    --border-subtle: rgba(255, 255, 255, 0.06);
+    --text-primary: #ededed;
+    --text-secondary: #a1a1aa;
+    --text-muted: #71717a;
+    --accent: #34d399;
+    --accent-amber: #f59e0b;
+    --badge-bg: rgba(255, 255, 255, 0.06);
+    --action-bar-bg: rgba(14, 14, 18, 0.88);
+}
+
+[data-theme="light"] {
+    --bg-page: #F7F5F0;
+    --bg-card: #FFFFFF;
+    --border-color: #E2DDD5;
+    --border-subtle: #ECE8E1;
+    --text-primary: #171614;
+    --text-secondary: #4A463F;
+    --text-muted: #7A7469;
+    --accent: #3E5A2B;
+    --accent-amber: #B45309;
+    --badge-bg: #EFECE6;
+    --action-bar-bg: rgba(247, 245, 240, 0.92);
+}
+
+* { box-sizing: border-box; margin: 0; padding: 0; }
+
+body {
+    background: var(--bg-page);
+    color: var(--text-primary);
+    font-family: 'Inter', -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+    font-size: 13.5px;
+    line-height: 1.5;
+    padding-bottom: 60px;
+    transition: background-color 0.25s ease, color 0.25s ease;
+    -webkit-font-smoothing: antialiased;
+}
+
+/* Action Bar */
+.action-bar {
+    position: sticky;
+    top: 0;
+    z-index: 100;
+    background: var(--action-bar-bg);
+    backdrop-filter: blur(12px);
+    -webkit-backdrop-filter: blur(12px);
+    border-bottom: 1px solid var(--border-color);
+    padding: 12px 24px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    max-width: 960px;
+    margin: 0 auto 24px auto;
+}
+
+.action-bar a, .action-bar button {
+    font-family: 'Space Grotesk', sans-serif;
+    font-size: 0.8rem;
+    font-weight: 500;
+    letter-spacing: 0.04em;
+    text-transform: uppercase;
+    text-decoration: none;
+    color: var(--text-secondary);
+    display: inline-flex;
+    align-items: center;
+    gap: 8px;
+    transition: color 0.2s ease, border-color 0.2s ease;
+}
+
+.action-bar a:hover {
+    color: var(--text-primary);
+}
+
+.action-controls {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+}
+
+.btn-action {
+    background: transparent;
+    border: 1px solid var(--border-color);
+    border-radius: 100px;
+    padding: 6px 14px;
+    cursor: pointer;
+    color: var(--text-primary);
+}
+.btn-action:hover {
+    border-color: var(--text-secondary);
+    background: var(--badge-bg);
+}
+.btn-primary {
+    background: var(--text-primary);
+    color: var(--bg-page) !important;
+    border-color: var(--text-primary);
+    font-weight: 600;
+}
+.btn-primary:hover {
+    opacity: 0.9;
+}
+
+[data-theme="light"] .theme-icon-sun { display: none; }
+[data-theme="light"] .theme-icon-moon { display: block; }
+[data-theme="dark"] .theme-icon-sun { display: block; }
+[data-theme="dark"] .theme-icon-moon { display: none; }
+
+/* Document Sheet */
+.resume-sheet {
+    max-width: 900px;
+    margin: 0 auto;
+    background: var(--bg-card);
+    border: 1px solid var(--border-color);
+    border-radius: 8px;
+    padding: 48px 52px;
+    box-shadow: 0 4px 24px rgba(0,0,0,0.04);
+}
+
+/* Header */
+.resume-header {
+    border-bottom: 2px solid var(--border-color);
+    padding-bottom: 18px;
+    margin-bottom: 22px;
+}
+.name {
+    font-family: 'Space Grotesk', sans-serif;
+    font-size: 28px;
+    font-weight: 700;
+    letter-spacing: -0.02em;
+    color: var(--text-primary);
+    margin-bottom: 4px;
+}
+.headline {
+    font-size: 14.5px;
+    font-weight: 500;
+    color: var(--accent);
+    margin-bottom: 10px;
+    letter-spacing: 0.02em;
+}
+.contact-links {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 14px;
+    font-size: 12.5px;
+    color: var(--text-secondary);
+}
+.contact-links a {
+    color: inherit;
+    text-decoration: none;
+    border-bottom: 1px solid var(--border-subtle);
+}
+.contact-links a:hover {
+    color: var(--text-primary);
+    border-bottom-color: var(--text-primary);
+}
+.contact-sep {
+    color: var(--text-muted);
+}
+
+/* Sections */
+.resume-section {
+    margin-bottom: 24px;
+}
+.section-title {
+    font-family: 'Space Grotesk', sans-serif;
+    font-size: 12.5px;
+    font-weight: 700;
+    letter-spacing: 0.1em;
+    text-transform: uppercase;
+    color: var(--text-muted);
+    border-bottom: 1px solid var(--border-color);
+    padding-bottom: 4px;
+    margin-bottom: 12px;
+}
+
+/* Professional Summary */
+.summary-text {
+    color: var(--text-secondary);
+    line-height: 1.6;
+    font-size: 13.5px;
+}
+
+/* Competency Grid */
+.skills-grid {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 10px 24px;
+}
+.skill-category {
+    font-size: 13px;
+    line-height: 1.5;
+}
+.skill-label {
+    font-weight: 600;
+    color: var(--text-primary);
+    font-size: 12.5px;
+    font-family: 'Space Grotesk', sans-serif;
+}
+.skill-val {
+    color: var(--text-secondary);
+}
+
+/* Job Articles */
+.job-item {
+    margin-bottom: 20px;
+    break-inside: avoid;
+}
+.job-item:last-child {
+    margin-bottom: 0;
+}
+.job-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: flex-start;
+    flex-wrap: wrap;
+    gap: 4px 12px;
+    margin-bottom: 6px;
+}
+.job-title {
+    font-family: 'Space Grotesk', sans-serif;
+    font-size: 14.5px;
+    font-weight: 600;
+    color: var(--text-primary);
+    margin: 0;
+}
+.job-company {
+    font-size: 13px;
+    font-weight: 500;
+    color: var(--accent);
+    margin-top: 1px;
+}
+.job-meta {
+    text-align: right;
+    font-size: 12px;
+    font-family: 'Space Grotesk', sans-serif;
+    color: var(--text-muted);
+    font-weight: 500;
+}
+.job-date {
+    display: block;
+}
+.job-location {
+    display: block;
+    font-size: 11.5px;
+    color: var(--text-muted);
+}
+.job-bullets {
+    padding-left: 18px;
+    margin-bottom: 6px;
+}
+.job-bullets li {
+    font-size: 13px;
+    color: var(--text-secondary);
+    line-height: 1.55;
+    margin-bottom: 4px;
+}
+.job-bullets strong {
+    color: var(--text-primary);
+    font-weight: 600;
+}
+.job-tech-tag {
+    font-size: 12px;
+    color: var(--text-muted);
+    margin-top: 4px;
+}
+.job-tech-tag strong {
+    color: var(--text-secondary);
+}
+
+/* Projects List */
+.projects-list {
+    padding-left: 18px;
+    margin: 0;
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+}
+.project-row {
+    font-size: 13px;
+    line-height: 1.55;
+    color: var(--text-secondary);
+}
+.project-row strong {
+    color: var(--text-primary);
+    font-weight: 600;
+}
+.project-row a {
+    color: var(--accent);
+    text-decoration: none;
+    border-bottom: 1px dotted var(--accent);
+}
+
+/* Education & Certs */
+.edu-item {
+    margin-bottom: 4px;
+}
+.edu-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: flex-start;
+    flex-wrap: wrap;
+    gap: 4px 12px;
+}
+.edu-degree {
+    font-family: 'Space Grotesk', sans-serif;
+    font-size: 14px;
+    font-weight: 600;
+    color: var(--text-primary);
+    margin: 0;
+}
+.edu-school {
+    font-size: 13px;
+    color: var(--text-secondary);
+    margin-top: 1px;
+}
+.edu-date {
+    font-size: 12px;
+    font-family: 'Space Grotesk', sans-serif;
+    color: var(--text-muted);
+    font-weight: 500;
+    white-space: nowrap;
+}
+.cert-list {
+    padding-left: 18px;
+    margin: 0;
+    font-size: 13px;
+    color: var(--text-secondary);
+    line-height: 1.55;
+}
+.cert-list li {
+    margin-bottom: 4px;
+}
+.cert-list strong {
+    color: var(--text-primary);
+    font-weight: 600;
+}
+
+/* Print Stylesheet */
+@page {
+    size: letter;
+    margin: 0.45in 0.5in;
+}
+
+@media print {
+    body {
+        background: #FFFFFF !important;
+        color: #000000 !important;
+        padding: 0 !important;
+        font-size: 11px !important;
+        line-height: 1.35 !important;
+    }
+    .action-bar {
+        display: none !important;
+    }
+    .resume-sheet {
+        border: none !important;
+        box-shadow: none !important;
+        padding: 0 !important;
+        max-width: 100% !important;
+    }
+    .name {
+        font-size: 20px !important;
+        color: #000000 !important;
+    }
+    .headline {
+        font-size: 11.5px !important;
+        color: #222222 !important;
+        margin-bottom: 4px !important;
+    }
+    .contact-links {
+        font-size: 9.5px !important;
+        gap: 8px !important;
+    }
+    .contact-links a {
+        color: #000000 !important;
+        border-bottom: none !important;
+    }
+    .section-title {
+        font-size: 10px !important;
+        margin-bottom: 6px !important;
+        padding-bottom: 2px !important;
+        border-bottom: 1px solid #777777 !important;
+        color: #000000 !important;
+    }
+    .summary-text {
+        font-size: 10.5px !important;
+        color: #222222 !important;
+        line-height: 1.4 !important;
+    }
+    .skills-grid {
+        gap: 4px 14px !important;
+    }
+    .skill-category {
+        font-size: 10px !important;
+    }
+    .skill-label {
+        font-size: 10px !important;
+        color: #000000 !important;
+    }
+    .skill-val {
+        color: #222222 !important;
+    }
+    .resume-section {
+        margin-bottom: 14px !important;
+    }
+    .job-item {
+        margin-bottom: 10px !important;
+        break-inside: avoid;
+    }
+    .job-title {
+        font-size: 11px !important;
+        font-weight: 700 !important;
+        color: #000000 !important;
+        margin: 0 !important;
+    }
+    .job-company {
+        font-size: 10.5px !important;
+        font-weight: 600 !important;
+        color: #222222 !important;
+        margin-top: 1px !important;
+    }
+    .job-meta {
+        font-size: 9.5px !important;
+        color: #333333 !important;
+        text-align: right !important;
+    }
+    .job-date {
+        font-size: 9.5px !important;
+        color: #333333 !important;
+    }
+    .job-location {
+        font-size: 9px !important;
+        color: #444444 !important;
+    }
+    .job-bullets li {
+        font-size: 10px !important;
+        line-height: 1.35 !important;
+        margin-bottom: 2px !important;
+        color: #222222 !important;
+    }
+    .job-bullets strong {
+        color: #000000 !important;
+    }
+    .job-tech-tag {
+        font-size: 9px !important;
+        color: #444444 !important;
+    }
+    .projects-list {
+        padding-left: 14px !important;
+        gap: 5px !important;
+    }
+    .project-row {
+        font-size: 10px !important;
+        line-height: 1.35 !important;
+        color: #222222 !important;
+        break-inside: avoid;
+    }
+    .project-row strong {
+        color: #000000 !important;
+    }
+    .project-row a {
+        color: #000000 !important;
+        border-bottom: none !important;
+    }
+    .edu-degree {
+        font-size: 10.5px !important;
+        font-weight: 700 !important;
+        color: #000000 !important;
+    }
+    .edu-school {
+        font-size: 9.5px !important;
+        color: #222222 !important;
+    }
+    .edu-date {
+        font-size: 9.5px !important;
+        color: #333333 !important;
+    }
+    .cert-list {
+        padding-left: 14px !important;
+    }
+    .cert-list li {
+        font-size: 9.5px !important;
+        color: #222222 !important;
+        line-height: 1.35 !important;
+        margin-bottom: 2px !important;
+    }
+    .cert-list strong {
+        color: #000000 !important;
+    }
+}
+
+@media (max-width: 768px) {
+    body {
+        padding: 16px 12px;
+    }
+    .action-bar {
+        padding: 8px 12px;
+        margin-bottom: 16px;
+    }
+    .resume-sheet {
+        padding: 24px 18px;
+        border-radius: 8px;
+    }
+    .resume-header {
+        margin-bottom: 16px;
+        padding-bottom: 14px;
+    }
+    .name {
+        font-size: 22px;
+    }
+    .headline {
+        font-size: 13px;
+        margin-bottom: 8px;
+    }
+    .contact-links {
+        gap: 6px 10px;
+        font-size: 12px;
+        line-height: 1.4;
+    }
+    .contact-sep {
+        display: none;
+    }
+    .contact-links a, .contact-links span {
+        display: inline-flex;
+        align-items: center;
+        word-break: break-word;
+    }
+    .skills-grid {
+        grid-template-columns: 1fr;
+        gap: 8px 0;
+    }
+    .resume-section {
+        margin-bottom: 18px;
+    }
+    .section-title {
+        font-size: 11.5px;
+        margin-bottom: 10px;
+    }
+    .summary-text {
+        font-size: 13px;
+        line-height: 1.55;
+    }
+    .job-item {
+        margin-bottom: 16px;
+    }
+    .job-header, .edu-header {
+        flex-direction: column;
+        gap: 2px;
+    }
+    .job-title {
+        font-size: 14px;
+    }
+    .job-company {
+        font-size: 12.5px;
+    }
+    .job-meta {
+        text-align: left;
+        margin-top: 2px;
+        display: flex;
+        flex-wrap: wrap;
+        align-items: center;
+        gap: 4px 6px;
+        font-size: 11.5px;
+    }
+    .job-date, .job-location {
+        display: inline;
+    }
+    .job-date::after {
+        content: " \2022";
+        margin-left: 6px;
+    }
+    .job-bullets {
+        padding-left: 16px;
+        margin-bottom: 6px;
+    }
+    .job-bullets li {
+        font-size: 12.5px;
+        line-height: 1.5;
+        margin-bottom: 4px;
+        word-break: break-word;
+    }
+    .job-tech-tag {
+        font-size: 11.5px;
+        line-height: 1.45;
+    }
+    .projects-list {
+        padding-left: 16px;
+        gap: 8px;
+    }
+    .project-row {
+        font-size: 12.5px;
+        line-height: 1.5;
+        word-break: break-word;
+    }
+    .edu-degree {
+        font-size: 13.5px;
+    }
+    .edu-school {
+        font-size: 12.5px;
+    }
+    .edu-date {
+        margin-top: 2px;
+        font-size: 11.5px;
+    }
+    .cert-list {
+        padding-left: 16px;
+        font-size: 12.5px;
+    }
+    .cert-list li {
+        margin-bottom: 4px;
+        word-break: break-word;
+    }
+}
+
+@media (max-width: 480px) {
+    body {
+        padding: 12px 8px;
+    }
+    .resume-sheet {
+        padding: 20px 14px;
+    }
+    .action-bar {
+        flex-direction: column;
+        gap: 10px;
+        align-items: stretch;
+    }
+    .action-bar a {
+        justify-content: center;
+    }
+    .action-controls {
+        display: flex;
+        gap: 8px;
+        width: 100%;
+    }
+    .btn-action {
+        flex: 1;
+        justify-content: center;
+        padding: 7px 10px;
+        font-size: 12px;
+    }
+    .name {
+        font-size: 20px;
+    }
+}
+</style>
+</head>
+<body>
+
+<!-- Screen Action Bar -->
+<aside class="action-bar">
+    <a href="index.html">
+        <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round">
+            <line x1="19" y1="12" x2="5" y2="12"></line>
+            <polyline points="12 19 5 12 12 5"></polyline>
+        </svg>
+        Back to Portfolio
+    </a>
+    <div class="action-controls">
+        <button class="btn-action" id="theme-toggle" aria-label="Toggle theme">
+            <svg class="theme-icon-sun" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                <circle cx="12" cy="12" r="5"></circle>
+                <line x1="12" y1="1" x2="12" y2="3"></line>
+                <line x1="12" y1="21" x2="12" y2="23"></line>
+                <line x1="4.22" y1="4.22" x2="5.64" y2="5.64"></line>
+                <line x1="18.36" y1="18.36" x2="19.78" y2="19.78"></line>
+                <line x1="1" y1="12" x2="3" y2="12"></line>
+                <line x1="21" y1="12" x2="23" y2="12"></line>
+                <line x1="4.22" y1="19.78" x2="5.64" y2="18.36"></line>
+                <line x1="18.36" y1="5.64" x2="19.78" y2="4.22"></line>
+            </svg>
+            <svg class="theme-icon-moon" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                <path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"></path>
+            </svg>
+            Theme
+        </button>
+        <button class="btn-action btn-primary" onclick="window.print()">
+            <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                <polyline points="6 9 6 2 18 2 18 9"></polyline>
+                <path d="M6 18H4a2 2 0 0 1-2-2v-5a2 2 0 0 1 2-2h16a2 2 0 0 1 2 2v5a2 2 0 0 1-2 2h-2"></path>
+                <rect x="6" y="14" width="12" height="8"></rect>
+            </svg>
+            Print / Save PDF
+        </button>
+    </div>
+</aside>
+
+<!-- Main Printable Resume Sheet -->
+<main class="resume-sheet">
+
+    <!-- Header -->
+    <header class="resume-header">
+        <h1 class="name">Peniel Ben</h1>
+        <p class="headline">Blockchain, Fintech, Systems &amp; Backend Engineer</p>
+        <div class="contact-links">
+            <a href="mailto:hello@peni.dev">hello@peni.dev</a>
+            <span class="contact-sep">&bull;</span>
+            <a href="https://peni.dev">peni.dev</a>
+            <span class="contact-sep">&bull;</span>
+            <a href="https://github.com/Penivera">github.com/Penivera</a>
+            <span class="contact-sep">&bull;</span>
+            <a href="https://linkedin.com/in/peniel-ben-065792266">linkedin.com/in/peniel-ben</a>
+            <span class="contact-sep">&bull;</span>
+            <a href="https://x.com/Penivera001">x.com/Penivera001</a>
+            <span class="contact-sep">&bull;</span>
+            <span>Akwa Ibom, Nigeria (Open to Remote)</span>
+        </div>
+    </header>
+
+    <!-- Professional Summary -->
+    <section class="resume-section">
+        <h2 class="section-title">Professional Summary</h2>
+        <p class="summary-text">
+            Blockchain, Fintech, and Systems Engineer with deep hands-on experience across the Solana, NEAR, Stellar, and TON ecosystems, writing production smart contracts in native Rust (no_std / pinocchio), Anchor, and NEAR SDK, and building fiat-first financial products where users never need to know settlement is on-chain. Winner of the Cleva &times; Tether Hackathon (Nov 2026) with Veil, contributor to CCXT (44k+ stars), multi-time NEAR Protocol bounty winner, Solana-certified developer, and Campus Lead at SuperteamNG. Comfortable operating from bare BPF entrypoints and cross-program invocations through to Naira/stablecoin payment rails, high-throughput trading backends, mission-critical government infrastructure, and open-source developer tooling.
+        </p>
+    </section>
+
+    <!-- Technical Skills / Competencies -->
+    <section class="resume-section">
+        <h2 class="section-title">Technical Skills</h2>
+        <div class="skills-grid">
+            <div class="skill-category">
+                <span class="skill-label">Blockchain &amp; Web3: </span>
+                <span class="skill-val">Solana (native no_std / pinocchio, Anchor), NEAR Protocol (NEAR SDK, Rust contracts), TON Connect v2, SPL Token / ATA, PDA derivation, CPI, on-chain escrow &amp; vesting, stablecoin integrations.</span>
+            </div>
+            <div class="skill-category">
+                <span class="skill-label">Smart Contracts &amp; Fintech Rails: </span>
+                <span class="skill-val">Fiat &amp; Stablecoin Settlement (FossaPay, Paj Cash, WhatsApp Cloud API), Umbra ZK Privacy &amp; Payroll, NEAR Intents &amp; Chain Signatures, Tokenized Equity Derivatives (Pyth, Meteora DBC), Escrow &amp; Vesting, Stellar Confidential Tokens.</span>
+            </div>
+            <div class="skill-category">
+                <span class="skill-label">Systems &amp; Languages: </span>
+                <span class="skill-val">Rust (Tokio, Axum, Actix Web, no_std BPF), Python (FastAPI, Celery), TypeScript, Node.js, WebAssembly (WASM), C/C++.</span>
+            </div>
+            <div class="skill-category">
+                <span class="skill-label">Trading &amp; Exchange Infrastructure: </span>
+                <span class="skill-val">CCXT (multi-exchange, Rust engine), CAFX high-frequency order pipeline, WebSocket market-data streaming, Anchor IDL parsing, on-chain transaction builders (solders, anchorpy).</span>
+            </div>
+            <div class="skill-category">
+                <span class="skill-label">Virtualization &amp; Cloud: </span>
+                <span class="skill-val">VMware ESXi 8.x, vCenter Server, Linux (Ubuntu, Debian), Microsoft Azure (Linux VPS), Docker Compose, Coolify, Traefik.</span>
+            </div>
+            <div class="skill-category">
+                <span class="skill-label">Storage, Databases &amp; Tooling: </span>
+                <span class="skill-val">PostgreSQL, Redis, ChromaDB, Synology NAS (RAID 5), Veeam Backup, GitHub Actions CI/CD, Sentry APM, mold/lld Linkers.</span>
+            </div>
+        </div>
+    </section>
+
+    <!-- Professional Experience -->
+    <section class="resume-section">
+        <h2 class="section-title">Professional Experience</h2>
+
+        <!-- Role 1: CAFX -->
+        <article class="job-item">
+            <div class="job-header">
+                <div>
+                    <h3 class="job-title">Development Lead, Blockchain &amp; Trading Infrastructure</h3>
+                    <div class="job-company">CAFX</div>
+                </div>
+                <div class="job-meta">
+                    <span class="job-date">2025 &ndash; Present</span>
+                    <span class="job-location">Remote</span>
+                </div>
+            </div>
+            <ul class="job-bullets">
+                <li><strong>Multi-Exchange Crypto Trading Platform:</strong> Led development of CAFX, a high-frequency digital asset trading platform integrating with crypto exchanges via CCXT. Architected the core order-processing pipeline in Rust and strategy/analytics layer in Python, targeting sub-millisecond execution latency on live order books.</li>
+                <li><strong>Real-Time Market Data Ingestion:</strong> Built concurrent WebSocket streaming microservices (Tokio async runtime) aggregating live market feeds across multiple venues without dropped messages or memory leaks under volatile surge conditions.</li>
+                <li><strong>Exchange Connectivity &amp; Protocol Depth:</strong> Leveraged deep CCXT internals knowledge (including merged engine architecture PR #30723) to build reliable, exchange-agnostic connectivity, handling REST/WebSocket authentication, rate limiting, and normalization across ~200 exchange venues.</li>
+            </ul>
+            <p class="job-tech-tag"><strong>Core Skills:</strong> Rust, Python, Tokio, CCXT, WebSockets, Low-Latency Market Data, Concurrency, Crypto Exchange Protocols</p>
+        </article>
+
+        <!-- Role 2: NEAR AI -->
+        <article class="job-item">
+            <div class="job-header">
+                <div>
+                    <h3 class="job-title">Open Source Contributor, WASM Security &amp; Agentic Systems</h3>
+                    <div class="job-company">NEAR AI (IronClaw)</div>
+                </div>
+                <div class="job-meta">
+                    <span class="job-date">2025 &ndash; 2026</span>
+                    <span class="job-location">Remote &bull; Open Source</span>
+                </div>
+            </div>
+            <ul class="job-bullets">
+                <li><strong>Capability-Based WASM Sandboxing on NEAR:</strong> Engineered secure WebAssembly plugin components for NEAR AI's IronClaw agentic OS (PR #34, 1,756 lines across 8 files, merged after 53 review comments), enabling autonomous agents to interact with GitHub and Discord without host system compromise.</li>
+                <li><strong>Zero-Trust Access Control:</strong> Implemented strict capability-based security boundaries preventing unauthorized memory access, data exfiltration, and external network calls by third-party WASM plugins, directly applicable to on-chain security model design.</li>
+                <li><strong>Defensive Engineering:</strong> Built rigorous input sanitization, path traversal defenses, and safe byte-boundary serialization to protect against arbitrary execution vulnerabilities across plugin boundaries.</li>
+            </ul>
+            <p class="job-tech-tag"><strong>Core Skills:</strong> Rust, WebAssembly (WASM), wit-bindgen, NEAR Protocol, Capability-Based Security, System Sandboxing</p>
+        </article>
+
+        <!-- Role 3: CCXT -->
+        <article class="job-item">
+            <div class="job-header">
+                <div>
+                    <h3 class="job-title">Open Source Systems &amp; Performance Engineer</h3>
+                    <div class="job-company">CCXT (Crypto Currency eXchange Trading Library)</div>
+                </div>
+                <div class="job-meta">
+                    <span class="job-date">2026</span>
+                    <span class="job-location">Remote &bull; Open Source</span>
+                </div>
+            </div>
+            <ul class="job-bullets">
+                <li><strong>Crypto Exchange Engine Architecture (44k+ Stars):</strong> Restructured CCXT's core Rust engine (PR #30723, merged), decoupling the hand-written runtime into <code>rust/ccxt-core</code> with zero breaking changes, accelerating developer iteration across the industry-standard multi-exchange trading library used by ~200 crypto venues.</li>
+                <li><strong>AI Agent Reference Implementation (XERJ Corpus Hub):</strong> Engine optimization commit (<code>ab01bbb1</code>) selected as a canonical reference in the XERJ Corpus Hub, indexed as verified memory for AI coding agents globally.</li>
+                <li><strong>CI Pipeline Stability:</strong> Eliminated catastrophic OOM crashes on CI runners by optimizing transpiler child-process fan-out, worker thread heaps, and AST batch caching; integrated automated mold/lld linker detection to cut compile times.</li>
+            </ul>
+            <p class="job-tech-tag"><strong>Core Skills:</strong> Rust, TypeScript, AST Transpilers, Node.js Worker Pools, mold / lld Linkers, Crypto Exchange Protocols, XERJ Hub</p>
+        </article>
+
+        <!-- Role 4: AKIRS / JRB -->
+        <article class="job-item">
+            <div class="job-header">
+                <div>
+                    <h3 class="job-title">Systems &amp; Backend Infrastructure Engineer</h3>
+                    <div class="job-company">Akwa Ibom State Internal Revenue Service (AKIRS) &amp; Joint Revenue Board (JRB)</div>
+                </div>
+                <div class="job-meta">
+                    <span class="job-date">2024 &ndash; Present</span>
+                    <span class="job-location">Akwa Ibom, Nigeria &bull; Contract</span>
+                </div>
+            </div>
+            <ul class="job-bullets">
+                <li><strong>Application Segment &amp; 99.9% Uptime:</strong> Engineered and administered the AKS application infrastructure segment at Equinix Colocation on the datacenter team's VMware ESXi cluster, ensuring 99.9% uptime for digital tax collection (<a href="https://akirs.ak.gov.ng/" target="_blank" style="color:var(--text-primary); text-decoration:underline;">akirs.ak.gov.ng</a>).</li>
+                <li><strong>Financial Data Reconciliation:</strong> Built automated revenue reconciliation platforms (FastAPI, PostgreSQL, Redis, ChromaDB) standardizing taxpayer and banking records across 31 Local Government Areas.</li>
+                <li><strong>Perimeter Defense &amp; Deployment Automation:</strong> Configured Traefik edge routing, multi-homed dual-IP DDoS isolation, and containerized deployments via Coolify with least-privilege RBAC and encrypted SSH keypairs.</li>
+            </ul>
+            <p class="job-tech-tag"><strong>Core Skills:</strong> VMware ESXi 8.x, Linux DMZ, Traefik, Coolify, Sophos XGS 138, Cisco Catalyst 1300, Synology DSM, Veeam, Python, FastAPI</p>
+        </article>
+
+        <!-- Role 5: Faschcom -->
+        <article class="job-item">
+            <div class="job-header">
+                <div>
+                    <h3 class="job-title">Systems, Backend &amp; Automation Engineer</h3>
+                    <div class="job-company">Faschcom</div>
+                </div>
+                <div class="job-meta">
+                    <span class="job-date">2024 &ndash; 2025</span>
+                    <span class="job-location">Remote / Hybrid</span>
+                </div>
+            </div>
+            <ul class="job-bullets">
+                <li><strong>Cloud Backend &amp; Automation:</strong> Engineered core backend microservices and asynchronous task pipelines (Python, Celery), streamlining operational workflows and reducing manual data processing overhead.</li>
+                <li><strong>Observability &amp; Downtime Reduction:</strong> Architected real-time APM and centralized telemetry (GlitchTip, Sentry) across production cloud workloads on Azure Linux VPS, cutting incident resolution times.</li>
+            </ul>
+            <p class="job-tech-tag"><strong>Core Skills:</strong> Python, Microsoft Azure (Linux VPS), GlitchTip, Sentry, Telemetry &amp; APM, Systemd, Docker</p>
+        </article>
+
+    </section>
+
+    <!-- Technical Projects -->
+    <section class="resume-section">
+        <h2 class="section-title">Blockchain &amp; Technical Projects</h2>
+        <ul class="projects-list">
+            <li class="project-row">
+                <strong>Veil &mdash; Cleva &times; Tether Hackathon Winner (Solana / Python / React / Fintech):</strong> Fiat-first payments, WhatsApp invoicing (Gemini intent parsing &amp; wallet-free sign-in), Umbra ZK private payroll, and Veil Sites visual builder for institutional collections, settled seamlessly in Naira (FossaPay/Paj Cash) or stablecoins on Solana. (<a href="https://yourveil.xyz" target="_blank">yourveil.xyz</a> &middot; <a href="https://github.com/Treasure-cd/veil-app" target="_blank">github.com/Treasure-cd/veil-app</a>)
+            </li>
+            <li class="project-row">
+                <strong>Bridge (Rust / WireGuard / SWIM):</strong> Self-aware multi-VM ingress mesh (SIWES industrial training project at the State Revenue Service) with WireGuard L3 overlay, SWIM epidemic gossip, Bully leader election, zero-copy <code>splice(2)</code> TLS SNI pass-through, and Coolify discovery. (<a href="https://bridgemesh.space" target="_blank">bridgemesh.space</a> &middot; <a href="https://github.com/Penivera/Bridge" target="_blank">github.com/Penivera/Bridge</a>)
+            </li>
+            <li class="project-row">
+                <strong>Sherd (Rust / GPUI / Solana Ed25519):</strong> Pure-Rust decentralized edge compute and local Wi-Fi mesh network with Zed GPUI native desktop client, Ed25519 Solana signing &amp; Argon2 auth, Unix IPC daemon/CLI, UDP gossip mesh, and distributed task mempool. (<a href="https://github.com/Penivera/sherd" target="_blank">github.com/Penivera/sherd</a>)
+            </li>
+            <li class="project-row">
+                <strong>Universal Name (.uni) (NEAR / Rust / FastAPI / MetaMask Snap):</strong> Chain-agnostic domain registry and multichain settlement layer mapping <code>.uni</code> names across 20+ blockchains with autonomous cross-chain intent routing via NEAR Intents (1Click API) and Chain Signatures, plus TS/Python/Rust SDKs and MyNearWallet integration. (<a href="https://unamereg.xyz/" target="_blank">unamereg.xyz</a> &middot; <a href="https://github.com/Penivera/Uname" target="_blank">github.com/Penivera/Uname</a>)
+            </li>
+            <li class="project-row">
+                <strong>Reach: Zero-Copy On-Chain Escrow (Solana / native Rust, pinocchio no_std):</strong> Local marketplace escrow program ported to bare <code>no_std</code> Rust with pinocchio (&lt;20KB, verified on devnet), implementing PDA task vaults, stablecoin CPI transfers, proportional dispute splits, and dual wallet + Naira on-ramp/off-ramp settlement. (<a href="https://github.com/Penivera/Reach" target="_blank">github.com/Penivera/Reach</a>)
+            </li>
+            <li class="project-row">
+                <strong>telegram-rs (Rust / crates.io):</strong> Async-first Rust SDK for the Telegram Bot API with TON Connect v2 wallet integration and WASM bridge, published on crates.io with 1,000+ downloads. (<a href="https://crates.io/crates/telegram-rs-2" target="_blank">crates.io/crates/telegram-rs-2</a>)
+            </li>
+            <li class="project-row">
+                <strong>Additional Experiments:</strong> StockForge (tokenized equity options/ETFs on Solana devnet), ChainCall (Anchor IDL &amp; tx simulator), Bantr (social match prediction on Solana).
+            </li>
+        </ul>
+    </section>
+
+    <!-- Leadership & Community -->
+    <section class="resume-section">
+        <h2 class="section-title">Leadership &amp; Honors</h2>
+        <div class="skills-grid">
+            <div class="skill-category">
+                <span class="skill-label">Blockchain Community: </span>
+                <span class="skill-val">Campus Lead at SuperteamNG (UNIUYO); Blockchain Lead at GDG on Campus, University of Uyo; brought the Solana Students Africa Campus Tour to UNIUYO (Nov 2025); Co-founder at CRYPTOBLISS_01.</span>
+            </div>
+            <div class="skill-category">
+                <span class="skill-label">Bounties &amp; Honors: </span>
+                <span class="skill-val">1st Place Winner, Cleva &times; Tether Hackathon (UNIUYO, Nov 2026 &mdash; Veil); 3-time NEAR Protocol Bounty Winner (including Qbit protocol bounty); XERJ Corpus Hub Selected Contributor (AI Agent Reference Memory); Solana Developer Certified (Cyfrin Updraft, Jul 2026); Undefeated Socrates Interfaculty Debate Champion, UNIUYO.</span>
+            </div>
+        </div>
+    </section>
+
+    <!-- Education -->
+    <section class="resume-section">
+        <h2 class="section-title">Education</h2>
+        <div class="edu-item">
+            <div class="edu-header">
+                <div>
+                    <h3 class="edu-degree">Bachelor of Science in Computer Science</h3>
+                    <div class="edu-school">University of Uyo, Akwa Ibom, Nigeria</div>
+                </div>
+                <span class="edu-date">In Progress</span>
+            </div>
+        </div>
+    </section>
+
+    <!-- Certifications -->
+    <section class="resume-section" style="margin-bottom: 0;">
+        <h2 class="section-title">Certifications</h2>
+        <ul class="cert-list">
+            <li><strong>Solana Developer Certification:</strong> Cyfrin Updraft (Credential ID: ABK3PXG305TX, Jul 2026)</li>
+            <li><strong>AI Fundamentals &amp; AI Literacy:</strong> IBM SkillsBuild (Mar 2026)</li>
+            <li><strong>Backend and Automations:</strong> Udemy</li>
+        </ul>
+    </section>
+
+</main>
+
+<script>
+    const toggle = document.getElementById('theme-toggle');
+    if (toggle) {
+        toggle.addEventListener('click', function() {
+            var current = document.documentElement.getAttribute('data-theme') || 'dark';
+            var next = current === 'dark' ? 'light' : 'dark';
+            document.documentElement.setAttribute('data-theme', next);
+            try {
+                localStorage.setItem('theme', next);
+            } catch (e) {}
+        });
+    }
+</script>
+</body>
+</html>
